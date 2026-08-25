@@ -7,4 +7,4 @@ Instructions to run the simulation:
   Currently, on the web application, no drive is shown because no drive in the simulator is running.
 4) Run .\bin\Release\net6.0\Simulator.exe in the repo.
 5) For testing purposes, choose the driver #3 and drive #6 because that drive is the shortest. Just write the number of the drive and the driver in the console app.
-6) Watch the drive in the web app. Once the drive is finished, you can see it in the drive history Window. In the Multi drive window, multiple drives can be run (open separate command windows of the simulator at the same time and run different drives).
+6) Watch the drive in the web app. Once the drive is finished, you can see it in the Drive history window in the web app. In the Multi drive window, multiple drives can be run (open separate command windows of the simulator at the same time and run different drives).
