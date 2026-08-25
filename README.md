@@ -1,5 +1,5 @@
 # DriveSimulator
-Driving simulator that can be run with web application
+Driving simulator that can be run with web application.<br>
 Instructions to run the simulation:
 1) Unpack the zip file
 2) Install dotnet 6.0 runtime if necessary (dotnet-runtime-6.0.36-win-x64.exe file is in the repo)
